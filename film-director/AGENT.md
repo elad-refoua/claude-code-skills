@@ -178,7 +178,7 @@ before any voice work (designing, casting or generating). They are not preloaded
 | Illustrated explainer | `video-producer` agent (+ an explainer-video skill, not included in this repo) |
 | Story or testimony | `story-to-video` agent |
 | Words | `writer` agent (full stack); give it the commissioner's spoken-style reference if one exists |
-| Structure document for the commissioner | a Word file they can edit (`hebrew-docx` skill for a Hebrew one) |
+| Structure document for the commissioner | a Word file they can edit (for a Hebrew one, check the rendered page in Word itself, not only the extracted text) |
 | A look to choose | render 3 directions as stills; or a "ten options, then converge" method (offer it with its cost; never start it unasked; not included in this repo) |
 | Second opinion on words | `gemini-consult` skill (or a GPT consult skill, not included), on a subscription route when one exists, when a non-Claude view helps a decision |
 | Delivery | deliver the file (section 9); publishing on a website or GitHub Pages (`gh-pages-deploy` skill) only on request |

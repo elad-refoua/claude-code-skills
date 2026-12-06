@@ -17,7 +17,7 @@ A director agent that owns a film from brief to delivery: it writes the treatmen
 - Python 3 with `numpy` and `Pillow`, plus `playwright` with Chromium for the code-drawn renderer:
   `pip install numpy pillow playwright && playwright install chromium`
 - A Gemini API key as an environment variable for narration and music (used by `audio-producer` and `code-drawn-film`): `GEMINI_API_KEY`. If your designed voices live in a different Google project, set `GEMINI_VOICE_API_KEY` to that project's key; it takes precedence.
-- Other items from this repo that it routes to: `code-drawn-film`, `audio-producer`, `ai-live-action-video`, `video-producer`, `story-to-video`, `writer`, `data-storytelling`, `nano-banana-poster`, `gemini-consult`, `ffmpeg-motion-only`, `hebrew-docx`, `suno-instrumental-prompt`, `gh-pages-deploy`.
+- Other items from this repo that it routes to: `code-drawn-film`, `audio-producer`, `ai-live-action-video`, `video-producer`, `story-to-video`, `writer`, `data-storytelling`, `nano-banana-poster`, `gemini-consult`, `ffmpeg-motion-only`, `suno-instrumental-prompt`, `gh-pages-deploy`.
 - Optional, not included in this repo: browser-driven routes that use a subscription you already pay for (images through ChatGPT, music through Lyria in the Gemini app), a GPT image skill, an explainer-video skill, and, on Windows, a hidden-launcher script (`run_hidden.vbs`; a minimal version is in `AGENT.md` section 2.3).
 - Fill in the `<SET_YOUR_PATH>` placeholders in `AGENT.md`: your studio folder, your film project folders, and any toolkit from a past film you reuse.
 
@@ -42,7 +42,7 @@ The memory folder starts empty. The agent creates its files on the first film, a
 ```bash
 git clone https://github.com/elad-refoua/claude-code-skills.git
 cp -r claude-code-skills/film-director ~/.claude/agents/
-cp -r claude-code-skills/{code-drawn-film,audio-producer,ai-live-action-video,data-storytelling,nano-banana-poster,gemini-consult,ffmpeg-motion-only,hebrew-docx,suno-instrumental-prompt,gh-pages-deploy} ~/.claude/skills/
+cp -r claude-code-skills/{code-drawn-film,audio-producer,ai-live-action-video,data-storytelling,nano-banana-poster,gemini-consult,ffmpeg-motion-only,suno-instrumental-prompt,gh-pages-deploy} ~/.claude/skills/
 cp -r claude-code-skills/{video-producer,story-to-video,writer} ~/.claude/agents/
 ```
 
