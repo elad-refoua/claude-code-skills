@@ -1,6 +1,6 @@
 # Claude Code — Skills & Agents
 
-A curated, privacy-scrubbed collection of **59** Claude Code **skills** (51) and **agents** (8), built and
+A curated, privacy-scrubbed collection of **60** Claude Code **skills** (52) and **agents** (8), built and
 used in real academic, clinical and research work, then stripped of personal data so they drop into
 your own setup.
 
@@ -88,7 +88,7 @@ purchases or publishing without a yes, and no secrets in chat or files.
 ```bash
 git clone https://github.com/elad-refoua/claude-code-skills.git
 cp -r claude-code-skills/film-director ~/.claude/agents/
-cp -r claude-code-skills/{code-drawn-film,audio-producer,ai-live-action-video,data-storytelling,nano-banana-poster,gemini-consult,ffmpeg-motion-only,suno-instrumental-prompt,gh-pages-deploy} ~/.claude/skills/
+cp -r claude-code-skills/{code-drawn-film,audio-producer,ai-live-action-video,data-storytelling,nano-banana-poster,gemini-consult,ffmpeg-motion-only,hebrew-docx,suno-instrumental-prompt,gh-pages-deploy} ~/.claude/skills/
 cp -r claude-code-skills/{video-producer,story-to-video,writer} ~/.claude/agents/
 ```
 
@@ -148,6 +148,7 @@ Then say "make a video about ..." or "direct a film" in Claude Code.
 | **[nano-deck](nano-deck/)** | Skill | ★★★★☆ | Builds a whole deck as AI-generated slide images assembled into PPTX. Use when designed image slides are wanted and editable text is not. |
 | **[html-to-pptx](html-to-pptx/)** | Skill | ★★★★☆ | HTML to PowerPoint, as editable text or pixel-exact images, with RTL. Use to turn HTML slides into a .pptx. |
 | **[html-to-pdf](html-to-pdf/)** | Skill | ★★★★★ | Pixel-accurate HTML to PDF with Puppeteer and automatic Hebrew/RTL. Use to export a page or report. |
+| **[hebrew-docx](hebrew-docx/)** | Skill | ★★★★☆ | Hebrew/RTL Word documents with python-docx that render correctly in Word: paragraphs, English and numbers inside Hebrew lines, tables, templates. Rules measured by rendering in Word, with two checks that do it for you (Windows and Word needed). Use when generating a Hebrew .docx. |
 | **[read-docx](read-docx/)** | Skill | ★★★★☆ | Extracts text, tables and tracked changes from .docx files, with Hebrew support. Use to read a Word file. |
 
 ### Film, audio & media
